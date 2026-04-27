@@ -83,10 +83,10 @@ class Flower:
 
 flowers = [
     Flower(-200, -250, "lavender"),
-    Flower(-80, -250, "lightblue"),
-    Flower(40, -250, "lightcoral"),
-    Flower(160, -250, "pink"),
-    Flower(-20, -180, "darkslategray"),
+    Flower(0, -250, "lightblue"),
+    Flower(100, -180, "lightcoral"),
+    Flower(200, -250, "pink"),
+    Flower(-100, -180, "darkslategray"),
 ]
 
 for f in flowers:
